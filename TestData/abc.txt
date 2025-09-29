@@ -1,0 +1,11 @@
+Defined and implemented test automation architecture using Selenium, BDD, and AccelQ.
+
+Designed performance testing strategy using JMeter and LoadRunner, optimizing application performance.
+
+Integrated automated test suites into CI/CD pipelines with Jenkins & Azure DevOps.
+
+Led framework migration from Selenium to AccelQ for enterprise-level scalability.
+
+Mentored SDETs & QA engineers, ensuring best practices and security standards.
+
+Built executive-level dashboards and traceability matrices for governance reporting.
